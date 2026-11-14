@@ -1,9 +1,10 @@
 # liuyuyuan-pet
 
-> Famling / 留屿园 — name reservation for the Famling companion platform.
+> Name reservation. Canonical project: **Famling / 留屿园**.
 
-- Main project: https://github.com/PerryLink/famling
-- Primary Chinese brand: 留屿园
-- npm: `liuyuyuan-pet`
-- Status: name reserved, 2026-11-14
-- License: MIT
+This repository/package only reserves the `liuyuyuan-pet` name. Everything points to:
+
+- https://github.com/PerryLink/famling
+- https://www.npmjs.com/package/famling
+
+Status: name reserved, 2026-11-14. License: MIT.
